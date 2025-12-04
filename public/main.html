@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valadkhani Cafe</title>
+    <link rel="stylesheet" href="./styles/main.css">
+
+<!-- bs5 and fa icons link place and maybe jquery -->
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.rtl.min.css" integrity="sha384-CfCrinSRH2IR6a4e6fy2q6ioOX7O6Mtm1L9vRvFZ1trBncWmMePhzvafv7oIcWiW" crossorigin="anonymous">
+
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js" integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y" crossorigin="anonymous"></script>
+    
+    <!---->
+    <script src="https://kit.fontawesome.com/b86fd65173.js" crossorigin="anonymous"></script>
+
+  </head>
+  <body class="position-relative">
+    <span id="authorId">
+      <i></i> <!-- whatsapp -->
+      <i></i> <!-- telegram -->
+      <i></i> <!-- x -->
+    </span>
+    <!------------------------قسمت header------------------------>
+    <header class="container-fluid py-4 d-flex justify-content-between" id="headerContainer">
+      <div class="userName">
+
+        <i class="fa-solid fa-user" style="color: #ffffff;"></i>
+      </div> <!-- نام یوزر گرفته میشود  -->
+      
+      <!------------------------------------>
+      <div class="totalPayment">
+        <span>0 تومن</span>
+      </div> <!--جمع خرید ها-->
+    </header>
+    <!-----------------------قسمت main---------------------------->
+    <main>
+      <div class="d-flex flex-wrap" id="filtersContainer">
+        <span class="my-2 mx-1">
+          <a href="#coffeeFilter">قهوه☕</a>
+        </span>
+        <span class="my-2 mx-1">
+          <a href="#coldFilter">نوشیدنی سرد🍸</a>
+        </span>
+        <span class="my-2 mx-1"> 
+          <a href="#cakeFilter">کیک🍰</a>
+        </span>
+        <!-- تگ anchor باید بزاری داخل هریک از span ها بعدا و یادت نره**** -->
+      </div>
+
+      <!-----------------------قسمت کارت ها در main------------------------>
+      <section class="container-fluid my-5">
+        <div class="container" id="#coffeeFilter">
+          <div class="row gap-1 gy-5 justify-content-between">
+            <div class="col-xl-2 col-md-3 col-12 card position-relative">
+              <div class="cardHeader">
+                <img src="./img/coffeeImg.jpg" alt="coffeeImg" class="img-fluid">
+              </div>
+              <!--  -->
+              <div class="cardBody py-3">
+                <h5>
+                  اسپرسو
+                </h5>
+              </div>
+            </div>
+            <!--  -->
+            <div class="col-xl-2 col-md-3 col-12 card position-relative">
+              <div class="cardHeader">
+                <img src="./img/coffeeImg.jpg" alt="coffeeImg" class="img-fluid">
+              </div>
+              <!--  -->
+              <div class="cardBody py-3">
+                <h5>
+                  لته
+                </h5>
+              </div>
+            </div>
+            <!--  -->
+            <div class="col-xl-2 col-md-3 col-12 card position-relative">
+              <div class="cardHeader">
+                <img src="./img/coffeeImg.jpg" alt="coffeeImg" class="img-fluid">
+              </div>
+              <!--  -->
+              <div class="cardBody py-3">
+                <h5>
+                  آمریکانو
+                </h5>
+              </div>
+            </div>
+            <!--  -->
+            <div class="col-xl-2 col-md-3 col-12 card position-relative">
+              <div class="cardHeader">
+                <img src="./img/coffeeImg.jpg" alt="coffeeImg" class="img-fluid">
+              </div>
+              <!--  -->
+              <div class="cardBody py-3">
+                <h5>
+                  موکا
+                </h5>
+              </div>
+            </div>
+            <!--  -->
+            <div class="col-xl-2 col-md-3 col-12 card position-relative">
+              <div class="cardHeader">
+                <img src="./img/coffeeImg.jpg" alt="coffeeImg" class="img-fluid">
+              </div>
+              <!--  -->
+              <div class="cardBody py-3">
+                <h5>
+                  کاپوچینو
+                </h5>
+              </div>
+            </div>
+            <!--  -->
+            <div class="col-xl-2 col-md-3 col-12 card position-relative">
+              <div class="cardHeader">
+                <img src="./img/coffeeImg.jpg" alt="coffeeImg" class="img-fluid">
+              </div>
+              <!--  -->
+              <div class="cardBody py-3">
+                <h5>
+                  لته <span style="font-size: .8rem;color: #a8a8a8;">سیروپ</span>
+                </h5>
+              </div>
+            </div>
+            <!--  -->
+            <div class="col-xl-2 col-md-3 col-12 card position-relative">
+              <div class="cardHeader">
+                <img src="./img/coffeeImg.jpg" alt="coffeeImg" class="img-fluid">
+              </div>
+              <!--  -->
+              <div class="cardBody py-3">
+                <h5>
+                  کارامل ماکیاتو
+                </h5>
+              </div>
+            </div>
+            <!--  -->
+            <div class="col-xl-2 col-md-3 col-12 card position-relative">
+              <div class="cardHeader">
+                <img src="./img/iceCoffeeImg.jpg" alt="coffeeImg" class="img-fluid">
+              </div>
+              <!--  -->
+              <div class="cardBody py-3">
+                <h5>
+                  آیس کارامل ماکیاتو
+                </h5>
+              </div>
+            </div>
+            <!--  -->
+            <div class="col-xl-2 col-md-3 col-12 card position-relative">
+              <div class="cardHeader">
+                <img src="./img/iceCoffeeImg.JPG" alt="coffeeImg" class="img-fluid">
+              </div>
+              <!--  -->
+              <div class="cardBody py-3">
+                <h5>
+                  آیس آمریکانو
+                </h5>
+              </div>
+            </div>
+            <!--  -->
+            <div class="col-xl-2 col-md-3 col-12 card position-relative">
+              <div class="cardHeader">
+                <img src="./img/iceCoffeeImg.jpg" alt="coffeeImg" class="img-fluid">
+              </div>
+              <!--  -->
+              <div class="cardBody py-3">
+                <h5>
+                  آیس لته
+                </h5>
+              </div>
+            </div>
+            <!--  -->
+            <div class="col-xl-2 col-md-3 col-12 card position-relative">
+              <div class="cardHeader">
+                <img src="./img/iceCoffeeImg.jpg" alt="coffeeImg" class="img-fluid">
+              </div>
+              <!--  -->
+              <div class="cardBody py-3">
+                <h5>
+                  آیس موکا
+                </h5>
+              </div>
+            </div>
+            <!--  -->
+            <div class="col-xl-2 col-md-3 col-12 card position-relative">
+              <div class="cardHeader">
+                <img src="./img/coffeeImg.jpg" alt="coffeeImg" class="img-fluid">
+              </div>
+              <!--  -->
+              <div class="cardBody py-3">
+                <h5>
+                  کورتادو
+                </h5>
+              </div>
+            </div>
+            <!--  -->
+            <div class="col-xl-2 col-md-3 col-12 card position-relative">
+              <div class="cardHeader">
+                <img src="./img/coffeeImg.jpg" alt="coffeeImg" class="img-fluid">
+              </div>
+              <!--  -->
+              <div class="cardBody py-3">
+                <h5>
+                  کمکس
+                </h5>
+              </div>
+            </div>
+            <!--  -->
+            <div class="col-xl-2 col-md-3 col-12 card position-relative">
+              <div class="cardHeader">
+                <img src="./img/coffeeImg.jpg" alt="coffeeImg" class="img-fluid">
+              </div>
+              <!--  -->
+              <div class="cardBody py-3">
+                <h5>
+                  کلد برو
+                </h5>
+              </div>
+            </div>
+            <!--  -->
+            <div class="col-xl-2 col-md-3 col-12 card position-relative">
+              <div class="cardHeader">
+                <img src="./img/coffeeImg.jpg" alt="coffeeImg" class="img-fluid">
+              </div>
+              <!--  -->
+              <div class="cardBody py-3">
+                <h5>
+                  فلت وایت
+                </h5>
+              </div>
+            </div>
+            <!--  -->
+          </div>          
+        </div>
+      </section>
+
+
+    </main>
+
+    <script src="./js/main.js" defer></script>
+  </body>
+</html>
